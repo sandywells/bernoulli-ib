@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact information in neural networks via a stochastic binary code</title>
+<style>
+  :root { --ink:#1B2A3A; --accent:#C2571A; --bg:#ffffff; --muted:#5c6670; --rule:#d9d5cc; --pale:#F3F1EC; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8ecf0; --accent:#f08a4b; --bg:#12181f; --muted:#a3adb7; --rule:#2c3640; --pale:#1b242d; }
+  }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.2rem 16px 3rem; }
+  h1 { font-size:1.65rem; line-height:1.25; margin:0 0 .6rem; }
+  h2 { font-size:1.05rem; margin:2rem 0 .5rem; padding-bottom:.3rem; border-bottom:2px solid var(--accent); }
+  .who { color:var(--muted); margin:0 0 1.4rem; }
+  .links { list-style:none; padding:0; margin:0; }
+  .links li { padding:.7rem .9rem; margin:.5rem 0; background:var(--pale); border-radius:6px; }
+  .links .soon { color:var(--muted); }
+  a { color:var(--accent); }
+  ul.pts { padding-left:1.2rem; } ul.pts li { margin:.35rem 0; }
+  footer { margin-top:2.5rem; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Network Thermodynamics from Latent Bernoulli Variables: Phase Transitions on a Smooth Energy Landscape</h1>
+  <p class="who">William M. Wells III &middot; Massachusetts Institute of Technology; Harvard Medical School and
+    Brigham and Women's Hospital<br>Poster at NLDL 2027, Troms&oslash;, 12&ndash;14 January 2027</p>
+
+  <h2>In brief</h2>
+  <p>A softplus unit is a ReLU averaged over logistic noise, and the sign of the noisy input is a latent bit.
+    Sampling the bits of one layer gives a binary code whose information about the input and about the label is
+    computed exactly, by listing every codeword, for codes of up to 12 bits.</p>
+  <ul class="pts">
+    <li>Measured this way, the information bottleneck of a trained network behaves like a first-order phase
+      transition: classes merge in jumps, codes persist past the point where a coarser code is better, and
+      reversing the sweep shows hysteresis.</li>
+    <li>The ideal bottleneck on the same inputs is continuous. The transitions belong to the trained network:
+      a factorised code or a network encoder is each enough to produce them.</li>
+    <li>On CIFAR and ImageNet the order in which classes merge reads out a class hierarchy.</li>
+    <li>As a training objective, the bottleneck did not improve generalisation or out-of-distribution detection
+      in the settings tested.</li>
+  </ul>
+
+  <h2>Materials</h2>
+  <ul class="links">
+    <li><a href="poster.pdf">Poster (PDF)</a></li>
+    <li class="soon">Paper: to appear on arXiv in January 2027. The link will be added here.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:sandywells@gmail.com">sandywells@gmail.com</a></p>
+
+  <footer>Last updated 18 December 2026.</footer>
+</main>
+</body>
+</html>
